@@ -1,7 +1,7 @@
 {
   "anchor": 189,
-  "consensus": null,
-  "forecast": null,
+  "consensus": 195.0,
+  "forecast": 193.0,
   "threshold": 178,
-  "fetched_at": "Thu Nov 26"
+  "fetched_at": "Tue Dec 1"
 }
