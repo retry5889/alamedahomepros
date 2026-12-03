@@ -1,0 +1,17 @@
+{
+  "ingested_time": "2026-12-03T15:17:05.316440+00:00",
+  "file": "news_rss_layoffs_20261203T151705Z_5b67e0ce614d.json",
+  "sha256": "5b67e0ce614dc1a9a8e3135d106277a5e1c3173e8a9af52b9586285ace9755a0",
+  "bytes": 237739,
+  "source_url": "news.google.com/rss",
+  "family": "L",
+  "queries": [
+    "layoffs",
+    "mass layoff",
+    "job cuts",
+    "furlough workers",
+    "unemployment claims week",
+    "workers laid off"
+  ],
+  "items": 496
+}
